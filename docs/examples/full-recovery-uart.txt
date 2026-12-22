@@ -1,0 +1,439 @@
+[ROM] Undec Cmd 0xec
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0xb0
+[ROM] Undec Cmd 0x92
+[ROM] non-DMA
+[ROM] Undec Cmd 0x92
+[ROM] non-DMA
+[ROM] Undec Cmd 0x92
+[ROM] non-DMA
+[ROM] Undec Cmd 0x92
+[ROM] non-DMA
+[ROM] Undec Cmd 0x92
+[ROM] non-DMA
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 0 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 0 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 1 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 1 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 2 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 2 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 3 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 0 CE 3 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 0 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 0 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 1 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 1 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 2 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 2 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 3 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 1 CE 3 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 0 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 0 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 1 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 1 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 2 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 2 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 3 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 2 CE 3 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 0 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 0 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 1 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 1 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 2 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 2 Bus 1
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 3 Bus 0
+<MFB> FlashQuadCtrlVerifyFlash: Lane 3 CE 3 Bus 1
+<MFB> ********************************
+<MFB> ***** Basic FLASH tests OK *****
+<MFB> ********************************
+<MFB> === Read Retry OFFSET TABLE ===
+02(   2) 02(   2) 01(   1) 00(   0) <MFB> 
+03(   3) 03(   3) 02(   2) F8(  -8) <MFB> 
+F1( -15) FD(  -3) FC(  -4) FA(  -6) <MFB> 
+ED( -19) FC(  -4) FF(  -1) F8(  -8) <MFB> 
+E7( -25) FB(  -5) F5( -11) F3( -13) <MFB> 
+DD( -35) F8(  -8) FB(  -5) F7(  -9) <MFB> 
+D3( -45) E4( -28) EF( -17) EE( -18) <MFB> 
+0F(  15) 0B(  11) 12(  18) 12(  18) <MFB> 
+0A(  10) 08(   8) 0E(  14) 0C(  12) <MFB> 
+05(   5) 08(   8) 0B(  11) 06(   6) <MFB> 
+FB(  -5) F7(  -9) 07(   7) EF( -17) <MFB> 
+00(   0) 00(   0) 00(   0) 00(   0) <MFB> 
+<MFB> ---> Sector size 0 bytes L-Page size 4096 bytes <---
+Security: Disabled 
+H/w Decode enabled
+<MFB> 
+
+*** MFB 60A Dec 15 2015 23:05:40 B:FW_PPRO_5_6_1_20140326_836378:FW_PPRO_6_0_A_Release-1134440
+*** Build Options : cfg/cfg_MLC_Hynix_RDD_64Gb_H27QDG8UDE5R_2Q_4C_1D_S -noenterprise -intel -asic -subdir SF-2281_Board -pdump -elog -ecli -release -ecliLevel0 -div2 -sysclk300 -nochipsocket -mfb -noecli -suffix PP_R03148_s512 ANYHOST
+*** Chip RevId from HW: B02 (ID=323486), FW Targeted For: B02 ASIC ***
+*** SysClk : 300 MHz
+*** Packer : 500 MHz
+*** Flash  : 830 MHz
+*** FlaDiv : 2
+*** GP1011 : 0 (0=Async ONFI, 1=Toggle, 2=ONFI, 3=Async Toggle)
+<MFB> 
+*** GPIO0 : 0
+<MFB> Scap charge wait
+<MFB> Scap charge done
+<MFB User> libSfStartC enter cfg:3fff41e8
+<MFB> RootFileOpen(): not allowed yet [fid:8, mode:00000001, flags:00000003].
+<MFB User> UserMain: CheckRetiredBlkCntAtClearSmart failed.
+<MFB User> Dynamic mask: 01, reportTcgProvState: 0
+<MFB User> Dynamic mask: 01, reportTcgProvState: 0
+<MFB> Special Bad Block Scan: Valid 1 NumBytes 879 numOnes 1
+<MFB> Read Device ID: AD DE 14 A7 42 4A
+<MFB> == Format mode ONE align 0 ==
+<MFB> ---> Sector size 0 bytes L-Page size 4096 bytes <---
+<MFB> Flash ID Check
+<MFB> Creating New Root
+<MFB> Bad Block Discovery ...
+<MFB> #package: 16 (signature: 0xBBD3)
+<MFB> #CE pin 1st: 2 2 2 2
+<MFB> #CE pin 2nd: 2 2 2 2
+<MFB> #CE pin 3rd: 2 2 2 2
+<MFB> #CE pin 4th: 2 2 2 2
+<MFB> Raw data:  0  1  2  3
+<MFB> Raw data:  4  5  6  7
+<MFB> Raw data: 16 17 18 19
+<MFB> Raw data: 20 21 22 23
+<MFB> Raw data:  8  9 10 11
+<MFB> Raw data: 12 13 14 15
+<MFB> Raw data: 24 25 26 27
+<MFB> Raw data: 28 29 30 31
+<MFB> Raw data:  0  0  0  0
+<MFB> Raw data:  0  0  0  0
+<MFB> Raw data:  0  0  0  0
+<MFB> Raw data:  0  0  0  0
+<MFB> Raw data:  0  0  0  0
+<MFB> Raw data:  0  0  0  0
+<MFB> Raw data:  0  0  0  0
+<MFB> Raw data:  0  0  0  0
+<MFB> Number of Bad Blocks for SE/plane/lane
+<MFB>  SE pl: ln0 ln1 ln2 ln3
+<MFB>   0  0:   3  19   0   0 
+<MFB>   0  1:   3   4   0   0 
+<MFB>   1  0:   4   4   0   0 
+<MFB>   1  1:   0   3   0   2 
+<MFB>   2  0:   3   0   1   0 
+<MFB>   2  1:   0   0   0   0 
+<MFB>   3  0:   0   0   0   0 
+<MFB>   3  1:   0   0   0   0 
+<MFB>   4  0:   0   0   0   0 
+<MFB>   4  1:   0   0   0   0 
+<MFB>   5  0:   0   0   0   0 
+<MFB>   5  1:   0   0   0   0 
+<MFB>   6  0:   0   0   0   0 
+<MFB>   6  1:   0   0   0   0 
+<MFB>   7  0:   0   0   0   0 
+<MFB>   7  1:   0   0   0   0 
+<MFB> Total Bad Block number is: 46 out of 67840
+<MFB> Added donor[0]= 1024
+<MFB> Added donor[1]= 1025
+<MFB> Added donor[2]= 1026
+<MFB> Added donor[3]= 1027
+<MFB> Added donor[4]= 1028
+<MFB> Added donor[5]= 1029
+<MFB> Added donor[6]= 1030
+<MFB> Added donor[7]= 1031
+<MFB> Added donor[8]= 1032
+<MFB> Added donor[9]= 1033
+<MFB> Added donor[10]= 1034
+<MFB> Added donor[11]= 1035
+<MFB> Added donor[12]= 1036
+<MFB> Added donor[13]= 1037
+<MFB> Added donor[14]= 1038
+<MFB> Added donor[15]= 1039
+<MFB> Added donor[16]= 1040
+<MFB> Added donor[17]= 1041
+<MFB> Added donor[18]= 1042
+<MFB> Added donor[19]= 1043
+<MFB> Added donor[20]= 1044
+<MFB> Added donor[21]= 1045
+<MFB> Added donor[22]= 1046
+<MFB> Added donor[23]= 1047
+<MFB> Added donor[24]= 1048
+<MFB> Added donor[25]= 1049
+<MFB> Added donor[26]= 1050
+<MFB> Added donor[27]= 1051
+<MFB> Added donor[28]= 1052
+<MFB> Added donor[29]= 1053
+<MFB> Added donor[30]= 1054
+<MFB> Added donor[31]= 1055
+<MFB> Added donor[32]= 1056
+<MFB> Added donor[33]= 1057
+<MFB> Added donor[34]= 1058
+<MFB> Added donor[35]= 1059
+<MFB> Enabling Remap Unit...
+<MFB> Erasing All Virgin Blocks...
+<MFB> Erase Error: rblock=110, SE=7, epa=0x21b80300, timeoutReg=0x00000000, errorReg=0x00000080
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> BUS=1 LANE MASK=0x4 CE=3 DIE=0 RBLOCK=110 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=110 se=7
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> Epage:21b80300, Lanes:4,numNewLocs:1
+<MFB> Added [1]=21b80304 to Grown Defect List
+<MFB> Epage:21b80380, Lanes:4,numNewLocs:1
+<MFB> Added [2]=21b80384 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=21b80304, bad rb=110, se=7, ln=2 <- replace blk=1024/0
+<MFB> HandleEraseError(): Remapping Bad=110/0 --> Repl=1024/0 SE=7 Lane=2
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=21b80384, bad rb=110, se=7, ln=2 <- replace blk=1024/1
+<MFB> HandleEraseError(): Remapping Bad=110/1 --> Repl=1024/1 SE=7 Lane=2
+<MFB> Erase Error: rblock=111, SE=7, epa=0x21bc0300, timeoutReg=0x00000000, errorReg=0x00000080
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> BUS=1 LANE MASK=0x4 CE=3 DIE=0 RBLOCK=111 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=111 se=7
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> Epage:21bc0300, Lanes:4,numNewLocs:1
+<MFB> Added [3]=21bc0304 to Grown Defect List
+<MFB> Epage:21bc0380, Lanes:4,numNewLocs:1
+<MFB> Added [4]=21bc0384 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=21bc0304, bad rb=111, se=7, ln=2 <- replace blk=1025/0
+<MFB> HandleEraseError(): Remapping Bad=111/0 --> Repl=1025/0 SE=7 Lane=2
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=21bc0384, bad rb=111, se=7, ln=2 <- replace blk=1025/1
+<MFB> HandleEraseError(): Remapping Bad=111/1 --> Repl=1025/1 SE=7 Lane=2
+<MFB> Erase Error: rblock=465, SE=4, epa=0x7440200, timeoutReg=0x00000000, errorReg=0x00000010
+<MFB> Error - Bus:0, CE:2, Die:0, lane mask:0x1, ErrInfo[1]:0x00000002
+<MFB> Error - Bus:0, CE:2, Die:0, lane mask:0x1, ErrInfo[1]:0x00000002
+<MFB> BUS=0 LANE MASK=0x1 CE=2 DIE=0 RBLOCK=465 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=465 se=4
+<MFB> Error - Bus:0, CE:2, Die:0, lane mask:0x1, ErrInfo[1]:0x00000002
+<MFB> Epage:7440200, Lanes:1,numNewLocs:1
+<MFB> Added [5]=07440201 to Grown Defect List
+<MFB> Epage:7440280, Lanes:1,numNewLocs:1
+<MFB> Added [6]=07440281 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=07440201, bad rb=465, se=4, ln=0 <- replace blk=1024/0
+<MFB> HandleEraseError(): Remapping Bad=465/0 --> Repl=1024/0 SE=4 Lane=0
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=07440281, bad rb=465, se=4, ln=0 <- replace blk=1024/1
+<MFB> HandleEraseError(): Remapping Bad=465/1 --> Repl=1024/1 SE=4 Lane=0
+<MFB> Erase Error: rblock=582, SE=7, epa=0x29180300, timeoutReg=0x00000000, errorReg=0x00000080
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> BUS=1 LANE MASK=0x4 CE=3 DIE=0 RBLOCK=582 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=582 se=7
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x4, ErrInfo[5]:0x02000000
+<MFB> Epage:29180300, Lanes:4,numNewLocs:1
+<MFB> Added [7]=29180304 to Grown Defect List
+<MFB> Epage:29180380, Lanes:4,numNewLocs:1
+<MFB> Added [8]=29180384 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=29180304, bad rb=582, se=7, ln=2 <- replace blk=1026/0
+<MFB> HandleEraseError(): Remapping Bad=582/0 --> Repl=1026/0 SE=7 Lane=2
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=29180384, bad rb=582, se=7, ln=2 <- replace blk=1026/1
+<MFB> HandleEraseError(): Remapping Bad=582/1 --> Repl=1026/1 SE=7 Lane=2
+<MFB> Erase Error: rblock=655, SE=6, epa=0xa3c0300, timeoutReg=0x00000000, errorReg=0x00000040
+<MFB> Error - Bus:0, CE:3, Die:0, lane mask:0x8, ErrInfo[1]:0x20000000
+<MFB> Error - Bus:0, CE:3, Die:0, lane mask:0x8, ErrInfo[1]:0x20000000
+<MFB> BUS=0 LANE MASK=0x8 CE=3 DIE=0 RBLOCK=655 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=655 se=6
+<MFB> Error - Bus:0, CE:3, Die:0, lane mask:0x8, ErrInfo[1]:0x20000000
+<MFB> Epage:a3c0300, Lanes:8,numNewLocs:1
+<MFB> Added [9]=0a3c0308 to Grown Defect List
+<MFB> Epage:a3c0380, Lanes:8,numNewLocs:1
+<MFB> Added [10]=0a3c0388 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=0a3c0308, bad rb=655, se=6, ln=3 <- replace blk=1024/0
+<MFB> HandleEraseError(): Remapping Bad=655/0 --> Repl=1024/0 SE=6 Lane=3
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=0a3c0388, bad rb=655, se=6, ln=3 <- replace blk=1024/1
+<MFB> HandleEraseError(): Remapping Bad=655/1 --> Repl=1024/1 SE=6 Lane=3
+<MFB> Erase Error: rblock=675, SE=4, epa=0xa8c0200, timeoutReg=0x00000000, errorReg=0x00000010
+<MFB> Error - Bus:0, CE:2, Die:0, lane mask:0x1, ErrInfo[1]:0x00000002
+<MFB> Error - Bus:0, CE:2, Die:0, lane mask:0x1, ErrInfo[1]:0x00000002
+<MFB> BUS=0 LANE MASK=0x1 CE=2 DIE=0 RBLOCK=675 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=675 se=4
+<MFB> Error - Bus:0, CE:2, Die:0, lane mask:0x1, ErrInfo[1]:0x00000002
+<MFB> Epage:a8c0200, Lanes:1,numNewLocs:1
+<MFB> Added [11]=0a8c0201 to Grown Defect List
+<MFB> Epage:a8c0280, Lanes:1,numNewLocs:1
+<MFB> Added [12]=0a8c0281 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=0a8c0201, bad rb=675, se=4, ln=0 <- replace blk=1025/0
+<MFB> HandleEraseError(): Remapping Bad=675/0 --> Repl=1025/0 SE=4 Lane=0
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=0a8c0281, bad rb=675, se=4, ln=0 <- replace blk=1025/1
+<MFB> HandleEraseError(): Remapping Bad=675/1 --> Repl=1025/1 SE=4 Lane=0
+<MFB> Erase Error: rblock=927, SE=7, epa=0x2e7c0300, timeoutReg=0x00000000, errorReg=0x00000080
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x2, ErrInfo[5]:0x00200000
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x2, ErrInfo[5]:0x00200000
+<MFB> BUS=1 LANE MASK=0x2 CE=3 DIE=0 RBLOCK=927 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=927 se=7
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x2, ErrInfo[5]:0x00200000
+<MFB> Epage:2e7c0300, Lanes:2,numNewLocs:1
+<MFB> Added [13]=2e7c0302 to Grown Defect List
+<MFB> Epage:2e7c0380, Lanes:2,numNewLocs:1
+<MFB> Added [14]=2e7c0382 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=2e7c0302, bad rb=927, se=7, ln=1 <- replace blk=1024/0
+<MFB> HandleEraseError(): Remapping Bad=927/0 --> Repl=1024/0 SE=7 Lane=1
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=2e7c0382, bad rb=927, se=7, ln=1 <- replace blk=1024/1
+<MFB> HandleEraseError(): Remapping Bad=927/1 --> Repl=1024/1 SE=7 Lane=1
+<MFB> Erase Error: rblock=978, SE=7, epa=0x2f480300, timeoutReg=0x00000000, errorReg=0x00000080
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x2, ErrInfo[5]:0x00200000
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x2, ErrInfo[5]:0x00200000
+<MFB> BUS=1 LANE MASK=0x2 CE=3 DIE=0 RBLOCK=978 PAGE=0 PLANE=0
+<MFB> HandleEraseError(): failed rb=978 se=7
+<MFB> Error - Bus:1, CE:3, Die:0, lane mask:0x2, ErrInfo[5]:0x00200000
+<MFB> Epage:2f480300, Lanes:2,numNewLocs:1
+<MFB> Added [15]=2f480302 to Grown Defect List
+<MFB> Epage:2f480380, Lanes:2,numNewLocs:1
+<MFB> Added [16]=2f480382 to Grown Defect List
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=2f480302, bad rb=978, se=7, ln=1 <- replace blk=1025/0
+<MFB> HandleEraseError(): Remapping Bad=978/0 --> Repl=1025/0 SE=7 Lane=1
+<MFB> HandleEraseError(): Replacement Candidate - epaWithBadMask:=2f480382, bad rb=978, se=7, ln=1 <- replace blk=1025/1
+<MFB> HandleEraseError(): Remapping Bad=978/1 --> Repl=1025/1 SE=7 Lane=1
+<MFB> No Host GDL!
+<MFB> Creating the Root Record ...
+<MFB> Input PE:     0
+<MFB> Drive RDD:100000 RDD Low:100000, PE:  2000 Options:0004 Warranty: 0
+<MFB> Format: WP Circuit Present (dynamic)
+<MFB> CreateAndVerifyRoot: fid=2 ibidx=6 buf=3fff046c buflen=3876
+<MFB> CreateAndVerifyRoot: fid=2 ibidx=7 buf=3fff046c buflen=3876
+<MFB> CreateAndVerifyRoot: fid=1 ibidx=2 buf=3fff0454 buflen=24
+<MFB> CreateAndVerifyRoot: fid=1 ibidx=3 buf=3fff0454 buflen=24
+<MFB> CreateAndVerifyRoot: fid=1 ibidx=4 buf=3fff0454 buflen=24
+<MFB> CreateAndVerifyRoot: fid=1 ibidx=5 buf=3fff0454 buflen=24
+<MFB> CreateAndVerifyRoot: fid=0 ibidx=0 buf=3fff14ec buflen=3876
+<MFB> CreateAndVerifyRoot: fid=0 ibidx=1 buf=3fff14ec buflen=3876
+<MFB> Initialize the Root ...
+<MFB> NEED NOT UPDATE CRR
+<MFB> NEED NOT UPDATE CRR
+<MFB> PPRO-15147 (LION-1540): Retired Root IBlocks=0.
+
+Found a valid Config Record.
+
+	Bus Width [bits]      = 32
+	Number of CE          = 4
+	Number of Die / CE    = 1
+	CE CFG (Bus Mode)     = 2-DIMM
+	Number of Bus         = 2
+	Flash Page Size       = 16384
+	Flash Page / Block    = 256
+	Number of Block / Die = 2048
+	E-Page Size           = 512
+	ECC Bytes             = 48
+	ECC Correction Power  = 29
+
+<MFB> Low PE Flashware File Feature : YES
+<MFB> Coalesce Compression Feature  : YES
+<MFB> Single Plane Remap Feature    : YES
+<MFB> RootInit: WP Circuit Present (dynamic)
+<MFB> EVT LOG. Panic Dump slot 0 epa 0x00040002
+<MFB> EVT LOG. Panic Dump slot 1 epa 0x20040002
+<MFB> EVT LOG. Panic Dump slot 2 epa 0x00040102
+<MFB> EVT LOG. Panic Dump slot 3 epa 0x20040102
+<MFB> ------> Root Record Versions: CONFIG=1, PRR=1 (ib=3,pp=32), SRR=1 (ib=7,pp=1) <------
+<MFB> UE: epa=00040200 laneMask=0xF bufId=148 ffBytes=9520 numEpages=17
+<MFB> Saving Bad Block List ...
+<MFB> UE: epa=20040200 laneMask=0xF bufId=149 ffBytes=9520 numEpages=17
+<MFB> UE: epa=00040300 laneMask=0xF bufId=150 ffBytes=9520 numEpages=17
+<MFB> Saving Grown Defect List ...
+<MFB> UE: epa=20040300 laneMask=0xF bufId=151 ffBytes=9520 numEpages=17
+<MFB> Initializing SMART root file ...
+<MFB> UE: epa=00080000 laneMask=0xF bufId=152 ffBytes=9520 numEpages=17
+<MFB> InitSmartLogRootFile: normalRBlocksCntAtClearSmart =1013
+<MFB> InitSmartLogRootFile: normalRBlocksCnt+1 =1014
+<MFB> UE: epa=20080000 laneMask=0xF bufId=153 ffBytes=9520 numEpages=17
+<MFB> InitSmartLogRootFile is done
+<MFB> Initializing XTS Global Keys ...
+<MFB> UE: epa=00080100 laneMask=0xF bufId=154 ffBytes=9520 numEpages=17
+<MFB> Initializing Life Table ...
+<MFB> Saving Life Table ...
+<MFB> UE: epa=20080100 laneMask=0xF bufId=155 ffBytes=9520 numEpages=17
+<MFB> Set LBA Offset to 0 ...
+<MFB> Clearing the Map Table ...
+<MFB> Clearing the SIN Table ...
+<MFB> Saving the MAP Table1 ...
+<MFB> UE: epa=00080200 laneMask=0xF bufId=156 ffBytes=9520 numEpages=17
+<MFB> Saving the MAP Table2 ...
+<MFB> UE: epa=20080200 laneMask=0xF bufId=157 ffBytes=9520 numEpages=17
+<MFB> Saving the SIN Table ...
+<MFB> UE: epa=00080300 laneMask=0xF bufId=158 ffBytes=9520 numEpages=17
+<MFB> Saving the Remap Table ...
+<MFB> UE: epa=20080300 laneMask=0xF bufId=159 ffBytes=9520 numEpages=17
+<MFB> Verifying the Remap Table ...
+<MFB> Saving the RD Table ...
+<MFB> UE: epa=000C0000 laneMask=0xF bufId=187 ffBytes=9520 numEpages=17
+<MFB> Saving the ID Data ...
+<MFB> UE: epa=200C0000 laneMask=0xF bufId=188 ffBytes=9520 numEpages=17
+<MFB> Saving the Free Table ...
+<MFB> UE: epa=000C0100 laneMask=0xF bufId=190 ffBytes=9520 numEpages=17
+<MFB> Finalizing the ROOT ...
+<MFB> UE: epa=200C0100 laneMask=0xF bufId=191 ffBytes=9520 numEpages=17
+<MFB> Factory Setup finished; you may reboot or download Flashware now.
+<MFB> UE: epa=000C0200 laneMask=0xF bufId=192 ffBytes=9520 numEpages=17
+<MFB> UE: epa=200C0200 laneMask=0xF bufId=202 ffBytes=9520 numEpages=17
+<MFB User> SCT_CONFIG_DRIVE_UNIQUE: user space synced
+<MFB> Firmware Fuse=0xFC00FC00, computed value=0xFC00
+<MFB> PPRO_STAMP FROM IMAGE: 06 00 00 fc 00 00 00 00
+<MFB> STAMP OK at offset 0x000000
+<MFB> RSA OK
+<MFB> UE: epa=00140000 laneMask=0xF bufId=206 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=3 iba=40 pgpln=9 to 255
+<MFB> Need 530752 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=20140000 laneMask=0xF bufId=208 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=5 iba=41 pgpln=9 to 255
+<MFB> UE: epa=000C0300 laneMask=0xF bufId=209 ffBytes=9520 numEpages=17
+<MFB> Need 465216 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=00140100 laneMask=0xF bufId=228 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=3 iba=42 pgpln=10 to 255
+<MFB> UE: epa=20140100 laneMask=0xF bufId=229 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=5 iba=43 pgpln=26 to 255
+<MFB> Need 399680 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=200C0300 laneMask=0xF bufId=1 ffBytes=9520 numEpages=17
+<MFB> UE: epa=00140200 laneMask=0xF bufId=2 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=3 iba=44 pgpln=34 to 255
+<MFB> Need 334144 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=20140200 laneMask=0xF bufId=38 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=5 iba=45 pgpln=10 to 255
+<MFB> UE: epa=00100000 laneMask=0xF bufId=39 ffBytes=9520 numEpages=17
+<MFB> Need 268608 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=00140300 laneMask=0xF bufId=84 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=3 iba=46 pgpln=9 to 255
+<MFB> UE: epa=20140300 laneMask=0xF bufId=85 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=5 iba=47 pgpln=51 to 255
+<MFB> Need 203072 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=20100000 laneMask=0xF bufId=138 ffBytes=9520 numEpages=17
+<MFB> UE: epa=00140000 laneMask=0xF bufId=139 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=3 iba=40 pgpln=60 to 255
+<MFB> Need 137536 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=20140000 laneMask=0xF bufId=201 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=5 iba=41 pgpln=9 to 255
+<MFB> UE: epa=00100100 laneMask=0xF bufId=202 ffBytes=9520 numEpages=17
+<MFB> Need 72000 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=00140100 laneMask=0xF bufId=16 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=3 iba=42 pgpln=10 to 255
+<MFB> UE: epa=20140100 laneMask=0xF bufId=17 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=5 iba=43 pgpln=77 to 255
+<MFB> Need 6464 More!
+<MFB> SATA_UPDATE_IN_PROGRESS
+<MFB> UE: epa=20100100 laneMask=0xF bufId=96 ffBytes=9520 numEpages=17
+<MFB> Validate SHA on Input Stream Microcode: PASS!
+<MFB> Found Appendix of4096
+<MFB> Validate SHA on Input Stream Appendix: PASS!
+<MFB> Did not find appendix signature.
+<MFB> Info 1: not a valid appendix.
+<MFB> UE: epa=00140200 laneMask=0xF bufId=97 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=3 iba=44 pgpln=78 to 255
+<MFB> Validate SHA on Root File 3: PASS!
+<MFB> UE: epa=20140200 laneMask=0xF bufId=254 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=5 iba=45 pgpln=0 to 255
+<MFB> UE: epa=00140300 laneMask=0xF bufId=255 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=4 iba=46 pgpln=78 to 255
+<MFB> UE: epa=20140300 laneMask=0xF bufId=78 ffBytes=9520 numEpages=17
+<MFB> <<<Read-Only Root Files Padding>>> Padding fid=6 iba=47 pgpln=78 to 255
+<MFB> Validate SHA on Root File 4: PASS!
+<MFB> Download Microcode PASS!
+<MFB> SATA_UPDATE_COMPLETE

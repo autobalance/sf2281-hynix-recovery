@@ -1,0 +1,92 @@
+Intel Pro 2500 | Selected output from the 256 GB test
+Final summaries only. Device names, PID fields and times omitted.
+
+[smart-5-final.txt]
+Device Model:     INTEL SSDSC2BF256A5 SATA 256GB
+Firmware Version: LB7i
+User Capacity:    256,060,514,304 bytes [256 GB]
+Sector Size:      512 bytes logical/physical
+SATA Version is:  SATA 3.2, 6.0 Gb/s (current: 6.0 Gb/s)
+SMART overall-health self-assessment test result: PASSED
+  5 Reallocated_Sector_Ct   0x0032   100   100   000    Old_age   Always       -       0
+ 12 Power_Cycle_Count       0x0032   100   100   000    Old_age   Always       -       4
+183 Runtime_Bad_Block       0x0032   100   100   000    Old_age   Always       -       0
+184 End-to-End_Error        0x0033   100   100   090    Pre-fail  Always       -       0
+187 Reported_Uncorrect      0x0032   100   100   000    Old_age   Always       -       0
+190 Airflow_Temperature_Cel 0x0032   071   100   000    Old_age   Always       -       71 (Min/Max 50/85)
+199 UDMA_CRC_Error_Count    0x0032   100   100   000    Old_age   Always       -       0
+241 Total_LBAs_Written      0x0032   100   100   000    Old_age   Always       -       8726
+    5        0        0  Not_testing
+
+[stage1a-rand4k-verify.log]
+stage1a_rand4k_verify: (groupid=0, jobs=1): err= 0
+Run status group 0 (all jobs):
+   READ: bw=194MiB/s (204MB/s), 194MiB/s-194MiB/s (204MB/s-204MB/s), io=4096MiB (4295MB), run=21077-21077msec
+  WRITE: bw=159MiB/s (167MB/s), 159MiB/s-159MiB/s (167MB/s-167MB/s), io=4096MiB (4295MB), run=25746-25746msec
+
+[stage1b-rand4k-mixed-ncq.log]
+stage1b_rand4k_mixed: (groupid=0, jobs=1): err= 0
+Run status group 0 (all jobs):
+   READ: bw=75.0MiB/s (78.7MB/s), 75.0MiB/s-75.0MiB/s (78.7MB/s-78.7MB/s), io=13.2GiB (14.2GB), run=180002-180002msec
+  WRITE: bw=75.0MiB/s (78.7MB/s), 75.0MiB/s-75.0MiB/s (78.7MB/s-78.7MB/s), io=13.2GiB (14.2GB), run=180002-180002msec
+
+[stage2-full-write-verify.log]
+full_main: (groupid=0, jobs=1): err= 0
+full_tail: (groupid=1, jobs=1): err= 0
+Run status group 0 (all jobs):
+   READ: bw=516MiB/s (541MB/s), 516MiB/s-516MiB/s (541MB/s-541MB/s), io=238GiB (256GB), run=472985-472985msec
+  WRITE: bw=264MiB/s (277MB/s), 264MiB/s-264MiB/s (277MB/s-277MB/s), io=238GiB (256GB), run=925726-925726msec
+Run status group 1 (all jobs):
+   READ: bw=84.0MiB/s (88.1MB/s), 84.0MiB/s-84.0MiB/s (88.1MB/s-88.1MB/s), io=344KiB (352kB), run=4-4msec
+  WRITE: bw=56.0MiB/s (58.7MB/s), 56.0MiB/s-56.0MiB/s (58.7MB/s-58.7MB/s), io=344KiB (352kB), run=6-6msec
+
+[stage3-coldboot-verify.log]
+full_main: (groupid=0, jobs=1): err= 0
+full_tail: (groupid=1, jobs=1): err= 0
+Run status group 0 (all jobs):
+   READ: bw=519MiB/s (545MB/s), 519MiB/s-519MiB/s (545MB/s-545MB/s), io=238GiB (256GB), run=470264-470264msec
+Run status group 1 (all jobs):
+   READ: bw=56.0MiB/s (58.7MB/s), 56.0MiB/s-56.0MiB/s (58.7MB/s-58.7MB/s), io=344KiB (352kB), run=6-6msec
+  ios=488258/0, merge=0/0, ticks=14583676/0, in_queue=14583676, util=92.76%
+
+[scttemp-0-baseline.txt]
+Current Temperature:                    57 Celsius
+Power Cycle Min/Max Temperature:     55/80 Celsius
+Under/Over Temperature Limit Count:   0/0
+Min/Max recommended Temperature:      0/65 Celsius
+Min/Max Temperature Limit:            0/70 Celsius
+
+[scttemp-1-after-stage1.txt]
+Current Temperature:                    70 Celsius
+Power Cycle Min/Max Temperature:     55/80 Celsius
+Under/Over Temperature Limit Count:   0/0
+Min/Max recommended Temperature:      0/65 Celsius
+Min/Max Temperature Limit:            0/70 Celsius
+
+[scttemp-2-after-stage2.txt]
+Current Temperature:                    79 Celsius
+Power Cycle Min/Max Temperature:     55/85 Celsius
+Under/Over Temperature Limit Count:   0/0
+Min/Max recommended Temperature:      0/65 Celsius
+Min/Max Temperature Limit:            0/70 Celsius
+
+[scttemp-3-pre-verify.txt]
+Current Temperature:                    52 Celsius
+Power Cycle Min/Max Temperature:     50/85 Celsius
+Under/Over Temperature Limit Count:   0/0
+Min/Max recommended Temperature:      0/65 Celsius
+Min/Max Temperature Limit:            0/70 Celsius
+
+[scttemp-4-after-stage3.txt]
+Current Temperature:                    73 Celsius
+Power Cycle Min/Max Temperature:     50/85 Celsius
+Under/Over Temperature Limit Count:   0/0
+Min/Max recommended Temperature:      0/65 Celsius
+Min/Max Temperature Limit:            0/70 Celsius
+
+[scttemp-5-final.txt]
+Current Temperature:                    71 Celsius
+Power Cycle Min/Max Temperature:     50/85 Celsius
+Under/Over Temperature Limit Count:   0/0
+Min/Max recommended Temperature:      0/65 Celsius
+Min/Max Temperature Limit:            0/70 Celsius

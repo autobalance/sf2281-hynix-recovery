@@ -1,0 +1,32 @@
+# Vendor firmware, manufacturing packages, and licenses (do not commit)
+*.vic
+*.mfp
+*.ffp
+*.dfp
+*.lic
+*.bin
+*.so*
+*.deb
+SF_Genesis*
+SF_ConfigurationManager
+SF_FieldUpdater
+SF_OEM_PackageManager
+checksum
+
+# Compiled binaries and objects
+sf_vfio_sweep
+*.o
+*.out
+
+# Logs, captures, and test outputs
+*.log
+*.jsonl
+*.txt
+!docs/*.txt
+!docs/examples/*.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
